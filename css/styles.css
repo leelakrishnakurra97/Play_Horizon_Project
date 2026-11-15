@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --bg-color: #0b0c10;      /* Matches the exact bg color of AI images */
+  --bg-color: #0b0c10;      
   --bg-secondary: #121319;
   --card-bg: rgba(255, 255, 255, 0.03);
   --card-border: rgba(255, 255, 255, 0.08);
@@ -88,7 +88,7 @@ body {
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 13px;
 }
 
 .brand-text {
@@ -100,7 +100,7 @@ body {
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+  filter: drop-shadow(0 2px 5px rgba(0,0,0,0.5));
 }
 
 .nav-links { display: flex; gap: 12px; }
@@ -155,7 +155,7 @@ body {
   opacity: 0.5;
 }
 
-/* Buttons */
+
 .btn {
   background: var(--primary);
   border: 1px solid rgba(255,255,255,0.2);
@@ -220,7 +220,7 @@ body {
   border-radius: 20px;
 }
 
-/* Home / Hub Dashboard */
+
 .hero-banner {
   background: linear-gradient(135deg, rgba(11,12,16,0.5) 0%, rgba(20,20,25,0.5) 100%);
   border-radius: 32px;
@@ -402,7 +402,7 @@ body {
   outline: none;
 }
 
-/* 3x3 Grid block borders */
+
 .sudoku-cell:nth-child(3n) { border-right: 2px solid var(--primary); }
 .sudoku-board > div:nth-child(9n+3), 
 .sudoku-board > div:nth-child(9n+6), 
@@ -438,7 +438,7 @@ body {
 }
 .num-btn:hover { background: rgba(0, 240, 255, 0.2); border-color: var(--primary); transform: scale(1.05); }
 
-/* Snake Styles */
+
 .snake-container {
   display: flex; flex-direction: column; align-items: center; gap: 24px;
 }
@@ -459,7 +459,6 @@ body {
   background: rgba(0,255,102,0.05);
 }
 
-/* Quiz existing mods for dark theme */
 .quiz-top {
   display: flex;
   justify-content: space-between;
